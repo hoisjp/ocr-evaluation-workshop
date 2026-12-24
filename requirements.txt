@@ -1,0 +1,5 @@
+openai>=2.0,<3
+azure-identity>=1.19
+python-dotenv>=1.0
+pillow>=10.0
+streamlit>=1.40
